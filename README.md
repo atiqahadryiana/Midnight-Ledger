@@ -19,7 +19,7 @@ A private internship application tracker with a calm, dark editorial interface
 <img src="https://open-sdg.org/sdg-translations/assets/img/goals/en/8.png" width="60" alt="SDG 8: Decent Work and Economic Growth">
 <img src="https://open-sdg.org/sdg-translations/assets/img/goals/en/9.png" width="60" alt="SDG 9: Industry, Innovation and Infrastructure">
 
-<br><br>
+<br>
 
 [Features](#-features) · [Security](#-security-model) · [Setup](#-setup) · [Deploy](#-deploying-to-vercel) · [API](#-api-routes) · [Tests](#-test-checklist)
 
