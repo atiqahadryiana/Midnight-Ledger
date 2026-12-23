@@ -13,8 +13,6 @@ A private internship application tracker with a calm, dark editorial interface
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-<br>
-
 <img src="https://open-sdg.org/sdg-translations/assets/img/goals/en/4.png" width="60" alt="SDG 4: Quality Education">
 <img src="https://open-sdg.org/sdg-translations/assets/img/goals/en/8.png" width="60" alt="SDG 8: Decent Work and Economic Growth">
 <img src="https://open-sdg.org/sdg-translations/assets/img/goals/en/9.png" width="60" alt="SDG 9: Industry, Innovation and Infrastructure">
